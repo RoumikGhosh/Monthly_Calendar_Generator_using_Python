@@ -14,7 +14,7 @@
 
 ---
 
-## ✨ About The Project
+##  About The Project
 
 **Monthly Calendar Generator** is a beginner-friendly Python project that generates a standard monthly calendar based on user-provided month and year.
 
@@ -22,7 +22,7 @@ The program uses Python's built-in `calendar` module to generate the calendar an
 
 Whether you need a quick monthly calendar or want to explore Python's built-in modules and file handling, this project provides a simple solution.
 
-## 🚀 Features
+##  Features
 
 - 📆 **Dynamic Calendar Generation** – Generate a calendar for any valid month and year.
 - ⌨️ **User Input** – Accepts month and year directly from the user.
@@ -31,7 +31,7 @@ Whether you need a quick monthly calendar or want to explore Python's built-in m
 - 📂 **Custom File Naming** – Creates filenames based on the selected year and month.
 - ⚡ **Lightweight & Fast** – Uses Python's built-in modules without additional dependencies.
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 | Technology | Purpose |
 |---|---|
@@ -39,7 +39,7 @@ Whether you need a quick monthly calendar or want to explore Python's built-in m
 | `calendar` | Monthly calendar generation |
 | File Handling | Saving calendar output into a text file |
 
-## 📁 Project Structure
+## Project Structure
 
 ```text
 Monthly-Calendar-Generator/
@@ -49,7 +49,7 @@ Monthly-Calendar-Generator/
 └── LICENSE
 ```
 
-## 💻 How It Works
+## How It Works
 
 **Step 1:** Run the program.
 
@@ -91,19 +91,7 @@ Calendar successfully saved in Calendar_2026_11.txt
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 ```
 
-## 📄 Generated File
-
-After successful execution, a text file is automatically created.
-
-**Example filename:**
-
-```text
-Calendar_2026_11.txt
-```
-
-The generated file contains the complete monthly calendar in a standard format.
-
-## 🎯 Learning Outcomes
+## Learning Outcomes
 
 Through this project, I explored and practised:
 
@@ -113,25 +101,6 @@ Through this project, I explored and practised:
 - Generating formatted output.
 - Reading and writing text files.
 - Understanding basic file-handling operations.
-
-## 🔮 Future Improvements
-
-Some features that could be added in future versions:
-
-- [ ] Graphical User Interface (GUI) using CustomTkinter.
-- [ ] Full-year calendar generation.
-- [ ] Export calendars as PDF files.
-- [ ] Custom calendar formatting and themes.
-- [ ] Highlight weekends and special dates.
-
-## 📜 License
-
-This project is licensed under the **MIT License**. You are free to use, modify, and distribute it under the terms of the license.
-
-See the `LICENSE` file for more information.
-
----
-
 
 <p align="center">
   <b>⏳ Time is yours, use it wisely — the program is ours!</b>
