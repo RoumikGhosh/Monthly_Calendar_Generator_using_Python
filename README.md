@@ -49,30 +49,6 @@ Monthly-Calendar-Generator/
 └── LICENSE
 ```
 
-## ⚙️ Installation & Setup
-
-Follow these steps to run the project on your local machine.
-
-**1. Clone the repository**
-
-```bash
-git clone https://github.com/YOUR-USERNAME/Monthly-Calendar-Generator.git
-```
-
-**2. Navigate to the project directory**
-
-```bash
-cd Monthly-Calendar-Generator
-```
-
-**3. Run the Python program**
-
-```bash
-python main.py
-```
-
-**Note:** Python 3.x must be installed on your system. No external libraries are required.
-
 ## 💻 How It Works
 
 **Step 1:** Run the program.
