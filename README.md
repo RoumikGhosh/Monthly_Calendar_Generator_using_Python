@@ -61,7 +61,7 @@ Monthly-Calendar-Generator/
 
 **Step 5:** The calendar is automatically saved as a text file.
 
-## 📸 Sample Output
+## Sample Output
 
 **Terminal Preview**
 
@@ -90,6 +90,16 @@ Calendar successfully saved in Calendar_2026_11.txt
 ----------------------------------------------------------------------
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 ```
+## Team members:
+
+| Student Name | University Roll No. | Individual Contribution |
+|---|---|---|
+| Roumik Ghosh | [2507163] | [Developed the Python game code and implemented the main logic,Managed GitHub repository, README documentation and project uploads.] |
+| Shoubhik Ghosh | [2507164] | [Managed hard copies, printouts and project documentation.] |
+| Paramjit Dutta | [120016254026] | [None] |
+
+All team members participated in the project and understood the overall working of the program.
+
 
 ## Learning Outcomes
 
@@ -101,6 +111,12 @@ Through this project, I explored and practised:
 - Generating formatted output.
 - Reading and writing text files.
 - Understanding basic file-handling operations.
+
+### References
+1. Python Official Documentation – https://docs.python.org/3/
+
+### Acknowledgements
+We would like to express our sincere gratitude to our Lab Instructor, Dr. Kingsuk Majumdar, and STA, Mr. Rathin Roy, for their guidance and support throughout this Python Mini Project.
 
 <p align="center">
   <b>⏳ Time is yours, use it wisely — the program is ours!</b>
