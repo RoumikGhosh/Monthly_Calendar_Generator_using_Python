@@ -44,7 +44,7 @@ Whether you need a quick monthly calendar or want to explore Python's built-in m
 ```text
 Monthly-Calendar-Generator/
 │
-├── main.py
+├── Calendar.py
 ├── README.md
 └── LICENSE
 ```
