@@ -90,11 +90,12 @@ Calendar successfully saved in Calendar_2026_11.txt
 ```
 ## Team members:
 
-| Student Name | University Roll No. | Individual Contribution | git hub |
-|---|---|---|
-| Roumik Ghosh | [2507163] | [Developed the Python game code and implemented the main logic,Managed GitHub repository, README documentation and project uploads.] |
-| Shoubhik Ghosh | [2507164] | [Managed hard copies, printouts and project documentation.] |
-| Paramjit Dutta | [120016254026] | [None] |
+Roumik Ghosh [2507163] : [Developed the Python game code and implemented the main logic,Managed GitHub repository, README documentation and project uploads.] 
+
+Shoubhik Ghosh[2507164] :[Managed hard copies, printouts and project documentation.] 
+GitHub:https://github.com/shoubhikghosh4-tech
+
+Paramjit Dutta[120016254026] : [None] 
 
 All team members participated in the project and understood the overall working of the program.
 
